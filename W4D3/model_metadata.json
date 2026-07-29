@@ -1,0 +1,45 @@
+{
+  "dataset": "Breast Cancer Wisconsin (sklearn.datasets.load_breast_cancer)",
+  "pipeline_steps": [
+    "StandardScaler",
+    "RandomForestClassifier"
+  ],
+  "train_test_split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  },
+  "versions": {
+    "model_v1": {
+      "version": "model_v1",
+      "random_seed": 42,
+      "pickle_file": "model_v1.pkl",
+      "joblib_file": "model_v1.joblib",
+      "test_accuracy": 0.9561,
+      "n_estimators": 100,
+      "created_at": "2026-07-24T09:02:42.186379+00:00",
+      "sklearn_version": "1.8.0"
+    },
+    "model_v2": {
+      "version": "model_v2",
+      "random_seed": 7,
+      "pickle_file": "model_v2.pkl",
+      "joblib_file": "model_v2.joblib",
+      "test_accuracy": 0.9561,
+      "n_estimators": 100,
+      "created_at": "2026-07-24T09:02:42.324853+00:00",
+      "sklearn_version": "1.8.0"
+    },
+    "model_v3": {
+      "version": "model_v3",
+      "random_seed": 123,
+      "pickle_file": "model_v3.pkl",
+      "joblib_file": "model_v3.joblib",
+      "test_accuracy": 0.9561,
+      "n_estimators": 100,
+      "created_at": "2026-07-24T09:02:42.459546+00:00",
+      "sklearn_version": "1.8.0"
+    }
+  },
+  "latest_version": "model_v3"
+}

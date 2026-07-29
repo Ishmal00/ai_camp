@@ -1,0 +1,29 @@
+[
+  {
+    "version": "model_v1",
+    "pickle_accuracy": 0.9561,
+    "joblib_accuracy": 0.9561,
+    "pickle_size_kb": 307.35,
+    "joblib_size_kb": 317.88,
+    "pickle_load_time_ms": 3.837,
+    "joblib_load_time_ms": 13.948
+  },
+  {
+    "version": "model_v2",
+    "pickle_accuracy": 0.9561,
+    "joblib_accuracy": 0.9561,
+    "pickle_size_kb": 305.94,
+    "joblib_size_kb": 316.47,
+    "pickle_load_time_ms": 3.891,
+    "joblib_load_time_ms": 10.549
+  },
+  {
+    "version": "model_v3",
+    "pickle_accuracy": 0.9561,
+    "joblib_accuracy": 0.9561,
+    "pickle_size_kb": 311.88,
+    "joblib_size_kb": 322.41,
+    "pickle_load_time_ms": 1.563,
+    "joblib_load_time_ms": 10.055
+  }
+]
